@@ -6,7 +6,7 @@ Write this code in the terminal of your Pc or the machine what the bot is runnin
 After updating the system, we install the pip3 package which will allow us to install all the python libraries.
 If you have already installed this package, feel free to skip this step and go to the next.
 
-<pre><code>$ sudo apt-get -y install python3-pip</code></pre>
+<pre><code>$ sudo apt install python3-pip</code></pre>
 
 To make sure the package has been installed correctly, we run this command to see its version:
 
